@@ -1,6 +1,5 @@
-Welcome to the be24-4th-fisher-Facet wiki!
 
-# 📚 Documentation
+# 📚 Welcome to the be24-4th-fisher-Facet wiki!
 
 ### 📝 핵심 기능 가이드
 * [💳 결제 및 정산 기능 소개](https://github.com/beyond-sw-camp/be24-4th-fisher-Facet/wiki/Backend-%E2%80%90-%EA%B2%B0%EC%A0%9C-%EB%B0%8F-%EC%A0%95%EC%82%B0-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
